@@ -39,9 +39,9 @@ DATA_DIR = Path(__file__).resolve().parent.parent / "chatbot"
 
 # ── DeepSeek settings (hardcoded) ──────────────────────────────
 # ⚠️ Is file me secret key hai — public GitHub repo me mat daalna (key leak ho jati hai).
-DEEPSEEK_API_KEY = "PASTE_YOUR_DEEPSEEK_API_KEY_HERE"
-DEEPSEEK_BASE_URL = "https://api.deepseek.com/v1"
-DEEPSEEK_MODEL = "deepseek-chat"
+DEEPSEEK_API_KEY = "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"
+DEEPSEEK_BASE_URL = "https://api.groq.com/openai/v1"
+DEEPSEEK_MODEL = "openai/gpt-oss-120b"
 
 
 def _key_ready() -> bool:
