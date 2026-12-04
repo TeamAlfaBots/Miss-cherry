@@ -12,11 +12,11 @@ from utils.rich import b, to_inline
 
 def start_rows():
     return [
-        [b("📨 Support", url=cfg.SUPPORT_LINK, style="primary", icon="support"),
-         b("📢 Updates", url=cfg.UPDATE_LINK, style="primary", icon="updates")],
-        [b("❓ Help & Commands", cb="help_menu", style="success", icon="help")],
-        [b("🌐 Language", cb="lang_menu", style="danger", icon="language"),
-         b("🪧 Info", cb="info_menu", style="danger", icon="info")],
+        [b("📨 𝐒𝗎𝗉𝗉𝗈𝗋𝗍", url=cfg.SUPPORT_LINK, style="primary", icon="support"),
+         b("📢 𝐔𝗉𝖽𝖺𝗍𝖾", url=cfg.UPDATE_LINK, style="primary", icon="updates")],
+        [b("❓ 𝐇𝖾𝗅𝗉 & 𝐂𝗈𝗆𝗆𝖺𝗇𝖽𝗌", cb="help_menu", style="success", icon="help")],
+        [b("🌐 𝐋𝖺𝗇𝗀𝗎𝖺𝗀𝖾", cb="lang_menu", style="danger", icon="language"),
+         b("🪧 𝐈𝗇𝖿𝗈", cb="info_menu", style="danger", icon="info")],
     ]
 
 
@@ -24,55 +24,55 @@ def info_rows():
     owner = cfg.OWNER_USERNAME.lstrip("@")
     dev = cfg.DEVELOPER_USERNAME.lstrip("@")
     return [
-        [b("👑 Owner", url=f"https://t.me/{owner}" if owner else "", style="primary", icon="owner"),
-         b("👨‍💻 Developer", url=f"https://t.me/{dev}" if dev else "", style="primary", icon="developer")],
-        [b("📂 Source", url=cfg.SOURCE_LINK, style="primary", icon="source")],
-        [b("◀️ Back", cb="start_menu", icon="back"),
-         b("✖️ Close", cb="close", style="danger", icon="close")],
+        [b("👑 𝐎𝗐𝗇𝖾𝗋", url=f"https://t.me/{owner}" if owner else "", style="primary", icon="owner"),
+         b("👨‍💻 𝐃𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋", url=f"https://t.me/{dev}" if dev else "", style="primary", icon="developer")],
+        [b("📂 𝐒𝗈𝗎𝗋𝖼𝖾", url=cfg.SOURCE_LINK, style="primary", icon="source")],
+        [b("◀️ 𝐁𝖺𝖼𝗄", cb="start_menu", icon="back"),
+         b("✖️ 𝐂𝗅𝗈𝗌𝖾", cb="close", style="danger", icon="close")],
     ]
 
 
 def help_rows():
     return [
-        [b("👮 Admin", cb="help_admin", style="danger", icon="m_admin"),
-         b("🌊 Antiflood", cb="help_antiflood", style="danger", icon="m_antiflood"),
-         b("🛡 AntiRaid", cb="help_antiraid", style="danger", icon="m_antiraid")],
-        [b("✅ Approval", cb="help_approval", style="primary", icon="m_approval"),
-         b("🔨 Bans", cb="help_bans", style="primary", icon="m_bans"),
-         b("🚫 Blocklist", cb="help_blocklist", style="primary", icon="m_blocklist")],
-        [b("🔍 Filters", cb="help_filters", style="success", icon="m_filters"),
-         b("👋 Greetings", cb="help_greetings", style="success", icon="m_greetings"),
-         b("🌐 Language", cb="help_language", style="success", icon="m_language")],
-        [b("📌 Pin", cb="help_pin", style="danger", icon="m_pin"),
-         b("🗑 Purge", cb="help_purge", style="danger", icon="m_purge"),
-         b("🚨 Report", cb="help_report", style="danger", icon="m_report")],
-        [b("📜 Rules", cb="help_rules", style="primary", icon="m_rules"),
-         b("⚠️ Warning", cb="help_warning", style="primary", icon="m_warning"),
-         b("🔑 Sudo", cb="help_sudo", style="primary", icon="m_sudo")],
-        [b("🤖 Chatbot", cb="help_chatbot", style="success", icon="m_chatbot")],
-        [b("📖 Miss Cherry Docs", url=cfg.DOCS_URL, style="success", icon="docs")],
-        [b("◀️ Back", cb="start_menu", style="primary", icon="back"),
-         b("✖️ Close", cb="close", style="danger", icon="close")],
+        [b("👮 𝐀𝖽𝗆𝗂𝗇", cb="help_admin", style="danger", icon="m_admin"),
+         b("🌊 𝐀𝗇𝗍𝗂𝖿𝗅𝗈𝗈𝖽", cb="help_antiflood", style="danger", icon="m_antiflood"),
+         b("🛡 𝐀𝗇𝗍𝗂𝗋𝖺𝗂𝖽", cb="help_antiraid", style="danger", icon="m_antiraid")],
+        [b("✅ 𝐀𝗉𝗉𝗋𝗈𝗏𝖺𝗅", cb="help_approval", style="primary", icon="m_approval"),
+         b("🔨 𝐁𝖺𝗇𝗌", cb="help_bans", style="primary", icon="m_bans"),
+         b("🚫 𝐁𝗅𝗈𝖼𝗄𝗅𝗂𝗌𝗍", cb="help_blocklist", style="primary", icon="m_blocklist")],
+        [b("🔍 𝐅𝗅𝗂𝗍𝖾𝗋𝗌", cb="help_filters", style="success", icon="m_filters"),
+         b("👋 𝐆𝗋𝖾𝖾𝗍𝗂𝗇𝗀𝗌", cb="help_greetings", style="success", icon="m_greetings"),
+         b("🌐 𝐋𝖺𝗇𝗀𝗎𝖺𝗀𝖾", cb="help_language", style="success", icon="m_language")],
+        [b("📌 𝐏𝗂𝗇", cb="help_pin", style="danger", icon="m_pin"),
+         b("🗑 𝐏𝗎𝗋𝗀𝗋", cb="help_purge", style="danger", icon="m_purge"),
+         b("🚨 𝐑𝖾𝗉𝗈𝗋𝗍", cb="help_report", style="danger", icon="m_report")],
+        [b("📜 𝐑𝗎𝗅𝖾𝗌", cb="help_rules", style="primary", icon="m_rules"),
+         b("⚠️ 𝐖𝖺𝗋𝗇𝗂𝗇𝗀𝗌", cb="help_warning", style="primary", icon="m_warning"),
+         b("🔑 𝐒𝗎𝖽𝗈", cb="help_sudo", style="primary", icon="m_sudo")],
+        [b("🤖 𝐂𝗁𝖺𝗍𝖻𝗈𝗍", cb="help_chatbot", style="success", icon="m_chatbot")],
+        [b("📖 𝐌𝗎𝗌𝗌 𝐂𝗁𝖾𝗋𝗋𝗒 𝐃𝗈𝖼𝗌", url=cfg.DOCS_URL, style="success", icon="docs")],
+        [b("◀️ 𝐁𝖺𝖼𝗄", cb="start_menu", style="primary", icon="back"),
+         b("✖️ 𝐂𝗅𝗈𝗌𝖾", cb="close", style="danger", icon="close")],
     ]
 
 
 def lang_rows():
-    langs = [("🇬🇧 English", "en"), ("🇮🇳 हिन्दी", "hi"), ("🇮🇳 Bhojpuri", "bh"),
+    langs = [("🇬🇧 𝐄𝗇𝗀𝗅𝗂𝗌𝗁", "en"), ("🇮🇳 हिन्दी", "hi"), ("🇮🇳 𝐁𝗁𝗈𝗃𝗉𝗎𝗋𝗂", "bh"),
              ("🇮🇳 தமிழ்", "ta"), ("🇸🇦 العربية", "ar"), ("🇷🇺 Русский", "ru")]
     rows = [[b(n, cb=f"setlang_{c}", style="success", icon=f"l_{c}") for n, c in langs[i:i + 2]]
             for i in range(0, len(langs), 2)]
-    rows.append([b("◀️ Back", cb="start_menu", style="primary", icon="back"),
-                 b("✖️ Close", cb="close", style="danger", icon="close")])
+    rows.append([b("◀️ 𝐁𝖺𝖼𝗄", cb="start_menu", style="primary", icon="back"),
+                 b("✖️ 𝐂𝗅𝗈𝗌𝖾", cb="close", style="danger", icon="close")])
     return rows
 
 
 def back_close_rows(back_data: str = "help_menu"):
-    return [[b("◀️ Back", cb=back_data, style="primary", icon="back"),
-             b("✖️ Close", cb="close", style="danger", icon="close")]]
+    return [[b("◀️ 𝐁𝖺𝖼𝗄", cb=back_data, style="primary", icon="back"),
+             b("✖️ 𝐂𝗅𝗈𝗌𝖾", cb="close", style="danger", icon="close")]]
 
 
 def back_rows(back_data: str = "help_menu"):
-    return [[b("◀️ Back", cb=back_data, style="primary", icon="back")]]
+    return [[b("◀️ 𝐁𝖺𝖼𝗄", cb=back_data, style="primary", icon="back")]]
 
 
 # classic keyboards (photo captions / fallback)
