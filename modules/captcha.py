@@ -238,7 +238,7 @@ async def captcha_press(client: Client, query: CallbackQuery):
         return await query.answer()
 
     if query.from_user.id != user_id:
-        return await query.answer("Ye captcha tumhare liye nahi hai.", show_alert=True)
+        return await query.answer("⚠️ 𝘛𝘩𝘪𝘴 𝘾𝘼𝙋𝙏𝘾𝙃𝘼 𝘝𝘦𝘳𝘪𝘤𝘢𝘵𝘪𝘰𝘯 𝘐𝘴 𝘕𝘰𝘵 𝘪𝘯𝘵𝘦𝘯𝘥𝘦𝘥 𝘧𝘰𝘳 𝘠𝘰𝘶.", show_alert=True)
 
     async def _close():
         _active.pop((chat_id, user_id), None)
@@ -252,11 +252,11 @@ async def captcha_press(client: Client, query: CallbackQuery):
         await _clear_pending(chat_id, user_id)
         await _close()
         return await query.answer(
-            "✅ Verified! Ab tum chat kar sakte ho." if was_pending else "✅ Tum pehle se verified ho.",
+            "✅ 𝙑𝙚𝙧𝙞𝙛𝙞𝙘𝙖𝙩𝙞𝙤𝙣 𝙎𝙪𝙘𝙘𝙚𝙨𝙨𝙛𝙪𝙡.𝘠𝘰𝘶 𝘊𝘢𝘯 𝘕𝘰𝘸 𝘚𝘵𝘢𝘳𝘵 𝘊𝘩𝘢𝘵𝘵𝘪𝘯𝘨." if was_pending else "✅ 𝘠𝘰𝘶 𝘢𝘳𝘦 𝘈𝘭𝘳𝘦𝘢𝘥𝘺 𝘝𝘦𝘳𝘪𝘧𝘪𝘦𝘥 !.",
             show_alert=False,
         )
     await _close()
-    await query.answer("❌ Verification fail. Message bhejoge to captcha dubara aayega.", show_alert=True)
+    await query.answer("❌ 𝙑𝙚𝙧𝙞𝙛𝙞𝙘𝙖𝙩𝙞𝙤𝙣 𝙁𝙖𝙞𝙡𝙚𝙙!  𝘚𝘦𝘯𝘥 𝘢 𝘮𝘦𝘴𝘴𝘢𝘨𝘦 𝘵𝘰 𝘳𝘦𝘤𝘦𝘪𝘷𝘦 𝘢 𝘯𝘦𝘸 𝘾𝘼𝙋𝙏𝘾𝙃𝘼 𝘢𝘯𝘥 𝘛𝘳𝘺 𝘈𝘨𝘢𝘪𝘯.", show_alert=True)
 
 
 # ══════════════════════════════════════════════
