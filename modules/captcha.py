@@ -283,13 +283,12 @@ async def cmd_captcha(client: Client, message: Message):
             ok = False
         if not ok:
             return await message.reply(
-                "❌ Captcha chalu nahi ho sakta: bot ko is group me <b>admin</b> banao "
-                "aur <b>Delete messages</b> ka right do, phir dobara <code>/vcaptcha on</code> likho."
+                "❌ 𝘾𝘼𝙋𝙏𝘾𝙃𝘼 𝘤𝘢𝘯𝘯𝘰𝘵 𝘣𝘦 𝘦𝘯𝘢𝘣𝘭𝘦𝘥 𝘣𝘦𝘤𝘢𝘶𝘴𝘦 𝘵𝘩𝘦 𝘣𝘰𝘵 𝘥𝘰𝘦𝘴 𝘯𝘰𝘵 𝘩𝘢𝘷𝘦 𝘵𝘩𝘦 𝘳𝘦𝘲𝘶𝘪𝘳𝘦𝘥 𝘱𝘦𝘳𝘮𝘪𝘴𝘴𝘪𝘰𝘯 𝘪𝘯 𝘵𝘩𝘪𝘴 𝘨𝘳𝘰𝘶𝘱.<b>𝘗𝘳𝘰𝘮𝘰𝘵𝘦</b> 𝘵𝘩𝘦 𝘣𝘰𝘵 𝘵𝘰 𝘢𝘥𝘮𝘪𝘯 "
+                "𝘈𝘯𝘥 <b>𝘎𝘳𝘦𝘯𝘵 𝘋𝘦𝘭𝘦𝘵𝘦 𝘔𝘦𝘴𝘴𝘢𝘨𝘦𝘴</b> 𝘗𝘦𝘳𝘮𝘪𝘴𝘴𝘪𝘰𝘯 𝘵𝘩𝘦𝘯  <code>/vcaptcha on</code> 𝘵𝘩𝘦𝘯 𝘵𝘳𝘺 𝘢𝘨𝘢𝘪𝘯."
             )
         await set_chat_setting(chat_id, "captcha", True)
         return await message.reply(
-            "✅ Captcha <b>ON</b>.\nAb naye members jab pehla message bhejenge, message delete hoga "
-            "aur captcha aayega. Purane members par koi asar nahi."
+            "✅ Captcha <b>ON</b>.\n𝘕𝘦𝘸 𝘔𝘦𝘮𝘣𝘦𝘳𝘴' 𝘍𝘪𝘳𝘴𝘵 𝘔𝘦𝘴𝘴𝘢𝘨𝘦 𝘸𝘪𝘭𝘭 𝘣𝘦 𝘈𝘶𝘵𝘰𝘮𝘢𝘵𝘪𝘤𝘢𝘭𝘭𝘺 𝘥𝘦𝘭𝘦𝘵𝘦𝘥, 𝘢𝘯𝘥 𝘈 𝘾𝘼𝙋𝙏𝘾𝙃𝘼 𝘝𝘦𝘳𝘪𝘧𝘪𝘤𝘢𝘵𝘪𝘰𝘯 𝘸𝘪𝘭𝘭 𝘢𝘱𝘱𝘦𝘢𝘳. 𝘌𝘹𝘪𝘴𝘵𝘪𝘯𝘨 𝘮𝘦𝘮𝘣𝘦𝘳𝘴 𝘸𝘪𝘭𝘭 𝘳𝘦𝘮𝘢𝘪𝘯 𝘤𝘰𝘮𝘱𝘭𝘦𝘵𝘦𝘭𝘺 𝘶𝘯𝘢𝘧𝘧𝘦𝘤𝘵𝘦𝘥.."
         )
     if val in ("off", "no", "disable"):
         await set_chat_setting(chat_id, "captcha", False)
