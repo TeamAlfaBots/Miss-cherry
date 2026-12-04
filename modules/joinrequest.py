@@ -36,7 +36,7 @@ from utils.log_reporter import send_log
 from utils.rich import b, to_inline
 
 # ── settings ───────────────────────────────────────────────────
-JR_IMG_URL = ""            # photo for the welcome DM. Empty = cfg.START_IMG
+JR_IMG_URL = "https://files.catbox.moe/a055r1.jpg"            # photo for the welcome DM. Empty = cfg.START_IMG
 NOTIFY_IDS_EXTRA = []      # extra user ids that should also get the Accept/Reject DM
 KEEP_DAYS = 3              # finished requests are deleted after this many days
 
