@@ -42,7 +42,7 @@ from utils.rich import b, to_inline
 
 # ── settings ───────────────────────────────────────────────────
 # Direct link to the captcha video (.mp4). Empty = captcha is sent as text only.
-CAPTCHA_VID_URL = ""
+CAPTCHA_VID_URL = "https://files.catbox.moe/2hyp4s.mp4"
 AUTO_DELETE_SECS = 15          # captcha message deletes itself after this
 PENDING_DAYS = 30              # an unverified user is forgotten after this many days
 
@@ -100,16 +100,16 @@ async def _clear_pending(chat_id: int, user_id: int):
 # ══════════════════════════════════════════════
 def _captcha_text(user) -> str:
     return (
-        "<b>🔐 Captcha Verification</b>\n\n"
+        "<b>🔐 𝘾𝙖𝙥𝙩𝙘𝙝𝙖 𝙑𝙚𝙧𝙞𝙛𝙞𝙘𝙖𝙩𝙞𝙤𝙣</b>\n\n"
         f"{mention(user)}\n"
-        "<b>You are a human?</b>"
+        "<b>𝘠𝘰𝘶 𝘢𝘳𝘦 𝘢 𝘩𝘶𝘮𝘢𝘯 ?</b>"
     )
 
 
 def _captcha_markup(chat_id: int, user_id: int):
     return to_inline([[
-        b("✅ Yes", cb=f"cap_yes_{chat_id}_{user_id}", style="success", icon="captcha_yes"),
-        b("❌ No", cb=f"cap_no_{chat_id}_{user_id}", style="danger", icon="captcha_no"),
+        b("✅ 𝐘𝖾𝗌", cb=f"cap_yes_{chat_id}_{user_id}", style="success", icon="captcha_yes"),
+        b("❌ 𝐍𝗈", cb=f"cap_no_{chat_id}_{user_id}", style="danger", icon="captcha_no"),
     ]])
 
 
