@@ -109,8 +109,8 @@ def _captcha_text(user) -> str:
 
 def _captcha_rows(chat_id: int, user_id: int) -> list:
     return [[
-        b("✅ Yes", cb=f"cap_yes_{chat_id}_{user_id}", style="success", icon="captcha_yes"),
-        b("❌ No", cb=f"cap_no_{chat_id}_{user_id}", style="danger", icon="captcha_no"),
+        b("✅ Yes", cb=f"cap_yes_{chat_id}_{user_id}", style="success", icon="5364035134725043602),
+        b("❌ No", cb=f"cap_no_{chat_id}_{user_id}", style="danger", icon="5418176590515285448),
     ]]
 
 
