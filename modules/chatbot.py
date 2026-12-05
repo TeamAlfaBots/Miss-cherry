@@ -42,8 +42,8 @@ DATA_DIR = Path(__file__).resolve().parent.parent / "chatbot"
 # Key: Render > Environment me `DEEPSEEK_API_KEY` daalo (best — key GitHub par nahi jaati).
 # Ya yahan seedha paste karo. ⚠️ Public repo me key push ki to Groq/DeepSeek use block kar dete hain.
 DEEPSEEK_API_KEY = os.getenv("DEEPSEEK_API_KEY", "").strip() or "PASTE_YOUR_DEEPSEEK_API_KEY_HERE"
-DEEPSEEK_BASE_URL = "https://api.groq.com/openai/v1"
-DEEPSEEK_MODEL = "openai/gpt-oss-120b"
+DEEPSEEK_BASE_URL = "https://api.sandbase.ai/v1"
+DEEPSEEK_MODEL = "deepseek/deepseek-v4.1-flash:free"
 
 
 def _key_ready() -> bool:
