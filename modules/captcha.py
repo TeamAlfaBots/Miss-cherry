@@ -43,7 +43,7 @@ from utils.rich import b, to_inline
 
 # ── settings ───────────────────────────────────────────────────
 # Direct link to the captcha video (.mp4). Empty = captcha is sent as text only.
-CAPTCHA_VID_URL = ""
+CAPTCHA_VID_URL = "https://files.catbox.moe/2hyp4s.mp4"
 AUTO_DELETE_SECS = 15          # captcha message deletes itself after this
 PENDING_DAYS = 30              # an unverified user is forgotten after this many days
 
