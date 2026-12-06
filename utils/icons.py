@@ -45,11 +45,11 @@ ICONS = {
     "back": "5253911945622332753",
     "close": "5255831443816327915",
     "confirm": "6267008582294705964",       # ✅ Confirm & Promote
-    "jr_accept": "ID_YAHAN",
-    "jr_reject": "ID_YAHAN",
-    "add_me": "ID_YAHAN",
-    "captcha_yes": "ID_YAHAN",
-    "captcha_no": "ID_YAHAN",
+    "jr_accept": "5364035134725043602",
+    "jr_reject": "5418176590515285448",
+    "add_me": "5417974701282571313",
+    "captcha_yes": "6266967801580231067",
+    "captcha_no": "6267237615720731788",
 }
 
 # merge into config (env BUTTON_ICONS wins)
