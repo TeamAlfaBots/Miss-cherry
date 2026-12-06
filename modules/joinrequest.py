@@ -1,25 +1,6 @@
 # ╔══════════════════════════════════════════╗
 # ║    Miss Cherry - Join Request Manager    ║
 # ╚══════════════════════════════════════════╝
-#
-# Works in every group / channel where the bot is admin (with the
-# "Add members / Invite users" right) and "Approve new members" is ON.
-#
-#   1. New join request  → the requester gets a welcome DM (photo + text + buttons)
-#                          every owner gets a DM with  ✅ Accept / ❌ Reject
-#   2. Owner (or sudo) taps a button → the request is approved / declined and
-#      ALL owner messages are updated ("accepted by X").
-#
-# Every message is a RICH MESSAGE (photo / text / buttons all inside one bubble,
-# the same look as the start / help menus). If rich messages are off or rejected
-# it silently falls back to a classic message with an inline keyboard.
-#
-#   • pending requests are stored in MongoDB → buttons keep working after a restart
-#   • owners are notified first, the welcome DM is sent in parallel (no delay)
-#   • if the approve call fails (e.g. missing right) the buttons STAY, so you can
-#     fix the permission and tap again
-#   • if no owner could be DM'd, a warning goes to LOG_GROUP_ID
-#   • double taps / two owners tapping together are handled safely
 
 import asyncio
 import html
