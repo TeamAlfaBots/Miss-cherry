@@ -40,17 +40,19 @@ def help_rows():
         [b("✅ 𝐀𝗉𝗉𝗋𝗈𝗏𝖺𝗅", cb="help_approval", style="primary", icon="m_approval"),
          b("🔨 𝐁𝖺𝗇𝗌", cb="help_bans", style="primary", icon="m_bans"),
          b("🚫 𝐁𝗅𝗈𝖼𝗄𝗅𝗂𝗌𝗍", cb="help_blocklist", style="primary", icon="m_blocklist")],
-        [b("🔍 𝐅𝗅𝗂𝗍𝖾𝗋𝗌", cb="help_filters", style="success", icon="m_filters"),
+        [b("🔍 𝐅𝗂𝗅𝗍𝖾𝗋𝗌", cb="help_filters", style="success", icon="m_filters"),
          b("👋 𝐆𝗋𝖾𝖾𝗍𝗂𝗇𝗀𝗌", cb="help_greetings", style="success", icon="m_greetings"),
          b("🌐 𝐋𝖺𝗇𝗀𝗎𝖺𝗀𝖾", cb="help_language", style="success", icon="m_language")],
         [b("📌 𝐏𝗂𝗇", cb="help_pin", style="danger", icon="m_pin"),
-         b("🗑 𝐏𝗎𝗋𝗀𝗋", cb="help_purge", style="danger", icon="m_purge"),
+         b("🗑 𝐏𝗎𝗋𝗀𝖾", cb="help_purge", style="danger", icon="m_purge"),
          b("🚨 𝐑𝖾𝗉𝗈𝗋𝗍", cb="help_report", style="danger", icon="m_report")],
         [b("📜 𝐑𝗎𝗅𝖾𝗌", cb="help_rules", style="primary", icon="m_rules"),
          b("⚠️ 𝐖𝖺𝗋𝗇𝗂𝗇𝗀𝗌", cb="help_warning", style="primary", icon="m_warning"),
          b("🔑 𝐒𝗎𝖽𝗈", cb="help_sudo", style="primary", icon="m_sudo")],
-        [b("🤖 𝐂𝗁𝖺𝗍𝖻𝗈𝗍", cb="help_chatbot", style="success", icon="m_chatbot")],
-        [b("📖 𝐌𝗎𝗌𝗌 𝐂𝗁𝖾𝗋𝗋𝗒 𝐃𝗈𝖼𝗌", url=cfg.DOCS_URL, style="success", icon="docs")],
+        [b("🤖 𝐂𝗁𝖺𝗍𝖻𝗈𝗍", cb="help_chatbot", style="success", icon="m_chatbot"),
+         b("🔐 𝐂𝖺𝗉𝗍𝖼𝗁𝖺", cb="help_captcha", style="success", icon="m_captcha"),
+         b("🛡 𝐒𝖾𝖼𝗎𝗋𝗂𝗍𝗒", cb="help_security", style="success", icon="m_security")],
+        [b("📖 𝐌𝗂𝗌𝗌 𝐂𝗁𝖾𝗋𝗋𝗒 𝐃𝗈𝖼𝗌", url=cfg.DOCS_URL, style="success", icon="docs")],
         [b("◀️ 𝐁𝖺𝖼𝗄", cb="start_menu", style="primary", icon="back"),
          b("✖️ 𝐂𝗅𝗈𝗌𝖾", cb="close", style="danger", icon="close")],
     ]
@@ -82,3 +84,4 @@ def help_kb():             return to_inline(help_rows())
 def lang_kb():             return to_inline(lang_rows())
 def back_close_kb(back_data: str = "help_menu"): return to_inline(back_close_rows(back_data))
 def back_kb(back_data: str = "help_menu"):       return to_inline(back_rows(back_data))
+    
