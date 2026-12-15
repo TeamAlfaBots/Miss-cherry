@@ -2,24 +2,7 @@
 # ║  Miss Cherry - Sticker reply + Premium   ║
 # ║  emoji (strrply.py)                      ║
 # ╚══════════════════════════════════════════╝
-#
-# 1) STICKER REPLY
-#    Someone replies to a bot message with a sticker (or sends a sticker
-#    to the bot in private) -> the bot answers with a random sticker from
-#    your sticker pack(s).
-#
-# 2) PREMIUM EMOJI
-#    Every normal emoji in the bot's text messages (🍒 ✅ ❌ ...) is turned
-#    into the matching premium/custom emoji from your emoji pack(s).
-#    Telegram only allows this in private / group / supergroup chats and
-#    only if the BOT OWNER has Telegram Premium (or the bot owns Fragment
-#    usernames).  In channels the plain emoji is shown (automatic fallback).
-#
-# HOW TO USE
-#    Paste your pack links below.  Leave a list empty to switch that feature
-#    off.  Nothing else to configure.
-#
-#    Owner command:  /strreload   -> re-reads the packs and shows counts.
+# Owner command:  /strreload   -> re-reads the packs and
 #
 # NOTE: this file must stay inside  modules/  (main.py loads plugins from
 # that folder only).
@@ -76,7 +59,7 @@ EMOJI_OVERRIDE = {
 
 REPLY_IN_PRIVATE = True     # also answer stickers sent to the bot in private
 MATCH_EMOJI = True          # prefer a sticker with the same emoji as the one received
-USER_COOLDOWN = 15          # seconds, per user, so nobody can spam the bot
+USER_COOLDOWN = 3          # seconds, per user, so nobody can spam the bot
 PACK_REFRESH = 6 * 3600     # re-read packs every 6 hours (file references expire)
 MAX_CONVERTED = 50          # Telegram allows ~100 entities per message
 
