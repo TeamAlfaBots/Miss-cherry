@@ -56,6 +56,20 @@ PROVIDERS = [
         "model": "deepseek/deepseek-v4.1-flash:free",
         "env": "DEEPSEEK_API_KEY",
     },
+    {
+        "name": "bansos",
+        "base_url": "https://bansos.gratis/v1",
+        "model": "deepseek-v4.1-flash-1017",
+        "env": "BANSOS_API_KEYS",
+    },
+    # Isi bansos key par doosra model (sirf tab kaam aayega jab upar wala model band ho / khaali jawab de;
+    # key ki 20 RPM limit dono me common hai). Pehle test karke hi khol-na:
+    # {
+    #     "name": "bansos-alt",
+    #     "base_url": "https://bansos.gratis/v1",
+    #     "model": "gemini-4-carbon",
+    #     "env": "BANSOS_API_KEYS",
+    # },
     # {
     #     "name": "groq",
     #     "base_url": "https://api.groq.com/openai/v1",
@@ -287,3 +301,4 @@ def status_text() -> str:
             line += f"\n    ⚠️ {html.escape(p.last_err[:110])}"
         lines.append(line)
     return "\n".join(lines)
+    
